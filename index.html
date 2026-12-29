@@ -1,11 +1,56 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ja">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101b2b">
+  <title>SKYBOUND — 横スクロールアクション</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="game.js" defer></script>
 </head>
 <body>
-    welcom!
+  <main class="game-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="SKYBOUND ホーム"><span class="brand-mark">S</span> SKYBOUND</a>
+      <span class="chapter">CHAPTER 01 <span aria-hidden="true">/</span> はじまりの草原</span>
+      <button class="reset-button" id="reset-button" type="button">最初から <span aria-hidden="true">↻</span></button>
+    </header>
+
+    <section class="intro" aria-labelledby="game-title">
+      <div>
+        <p class="eyebrow">A LITTLE ADVENTURE</p>
+        <h1 id="game-title">風の向こうへ。</h1>
+      </div>
+      <p class="intro-copy">走って、跳んで、敵を倒そう。<br>丘の向こうの旗がゴール！</p>
+    </section>
+
+    <section class="game-card" aria-label="ゲーム画面">
+      <div class="game-hud" aria-live="polite">
+        <div class="hearts" id="hearts" aria-label="残りライフ">♥ ♥ ♥</div>
+        <div class="hud-center"><span class="status-dot"></span> ADVENTURE MODE</div>
+        <div class="distance" id="distance">0 <span>m</span></div>
+      </div>
+      <div class="canvas-wrap">
+        <canvas id="game" aria-label="横スクロールアクションゲーム。矢印キーまたはAとDで移動、スペースでジャンプ、Jで攻撃。">
+          このゲームを遊ぶにはCanvasに対応したブラウザーが必要です。
+        </canvas>
+        <div class="touch-controls" aria-label="タッチ操作">
+          <div class="touch-move">
+            <button type="button" data-control="left" aria-label="左へ移動">←</button>
+            <button type="button" data-control="right" aria-label="右へ移動">→</button>
+          </div>
+          <div class="touch-actions">
+            <button type="button" data-control="attack" aria-label="攻撃">⚔</button>
+            <button type="button" data-control="jump" aria-label="ジャンプ">↑</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bottom-bar">
+      <p><kbd>←</kbd> <kbd>→</kbd> 移動 <span class="separator">·</span> <kbd>SPACE</kbd> ジャンプ <span class="separator">·</span> <kbd>J</kbd> 攻撃</p>
+      <p class="made-for">ちいさな冒険を、さあ始めよう <span aria-hidden="true">✦</span></p>
+    </footer>
+  </main>
 </body>
 </html>
