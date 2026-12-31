@@ -3,7 +3,7 @@
 :root {
   color-scheme: dark;
   font-family: "DM Sans", "Noto Sans JP", sans-serif;
-  background: #101b2b;
+  background: #050714;
   color: #f4f6f8;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -21,8 +21,8 @@ body {
   min-height: 100vh;
   margin: 0;
   background:
-    radial-gradient(ellipse at 50% -20%, rgb(46 72 105 / 38%), transparent 60%),
-    #101b2b;
+    radial-gradient(ellipse at 50% -20%, rgb(80 40 150 / 34%), transparent 58%),
+    linear-gradient(180deg, #090a18 0%, #050714 100%);
 }
 
 button,
@@ -61,8 +61,9 @@ a {
   height: 28px;
   place-items: center;
   border-radius: 8px;
-  background: #b6f36b;
-  color: #15221a;
+  background: #29e7ff;
+  color: #080a18;
+  box-shadow: 0 0 18px rgb(41 231 255 / 55%);
   font-size: 16px;
   letter-spacing: 0;
 }
@@ -104,7 +105,8 @@ a {
 
 .reset-button span {
   margin-left: 7px;
-  color: #b6f36b;
+  color: #29e7ff;
+  text-shadow: 0 0 8px rgb(41 231 255 / 80%);
   font-size: 15px;
 }
 
@@ -118,7 +120,7 @@ a {
 
 .eyebrow {
   margin: 0 0 8px;
-  color: #b6f36b;
+  color: #29e7ff;
   font-family: "DM Mono", monospace;
   font-size: 10px;
   letter-spacing: 0.2em;
@@ -140,10 +142,12 @@ h1 {
 
 .game-card {
   overflow: hidden;
-  border: 1px solid rgb(255 255 255 / 13%);
+  border: 1px solid rgb(41 231 255 / 22%);
   border-radius: 13px;
-  background: #162438;
-  box-shadow: 0 24px 80px rgb(0 0 0 / 24%);
+  background: #090b1d;
+  box-shadow:
+    0 24px 80px rgb(0 0 0 / 38%),
+    0 0 28px rgb(41 231 255 / 8%);
 }
 
 .game-hud {
@@ -152,11 +156,13 @@ h1 {
   grid-template-columns: 1fr 1fr 1fr;
   align-items: center;
   padding: 0 18px;
-  background: #17263a;
+  background: #090b1d;
+  border-bottom: 1px solid rgb(41 231 255 / 12%);
 }
 
 .hearts {
-  color: #ff7f72;
+  color: #ff3fd1;
+  text-shadow: 0 0 10px rgb(255 63 209 / 72%);
   font-size: 15px;
   letter-spacing: 3px;
 }
@@ -174,8 +180,8 @@ h1 {
   height: 6px;
   margin: 0 7px 1px 0;
   border-radius: 50%;
-  background: #b6f36b;
-  box-shadow: 0 0 9px rgb(182 243 107 / 60%);
+  background: #29e7ff;
+  box-shadow: 0 0 10px rgb(41 231 255 / 90%);
 }
 
 .distance {
@@ -192,7 +198,7 @@ h1 {
 .canvas-wrap {
   position: relative;
   overflow: hidden;
-  background: #a9d8e8;
+  background: #090b22;
   aspect-ratio: 16 / 9;
   touch-action: none;
 }
@@ -224,10 +230,11 @@ canvas {
 .touch-controls button {
   width: 52px;
   height: 52px;
-  border: 1px solid rgb(255 255 255 / 36%);
+  border: 1px solid rgb(41 231 255 / 72%);
   border-radius: 50%;
-  background: rgb(18 32 48 / 58%);
+  background: rgb(9 11 29 / 72%);
   color: white;
+  box-shadow: inset 0 0 12px rgb(41 231 255 / 10%), 0 0 12px rgb(41 231 255 / 18%);
   font-size: 22px;
   font-weight: 700;
   touch-action: none;
@@ -239,12 +246,14 @@ canvas {
 .touch-controls button[data-control="jump"] {
   width: 62px;
   height: 62px;
-  background: rgb(73 111 63 / 78%);
+  background: rgb(20 126 145 / 78%);
+  box-shadow: 0 0 16px rgb(41 231 255 / 45%);
 }
 
 .touch-controls button[data-control="attack"] {
   margin: 0 4px 4px 0;
-  background: rgb(155 78 65 / 80%);
+  background: rgb(126 22 124 / 80%);
+  box-shadow: 0 0 16px rgb(255 63 209 / 42%);
 }
 
 .bottom-bar {
@@ -278,7 +287,8 @@ kbd {
 
 .made-for span {
   margin-left: 5px;
-  color: #b6f36b;
+  color: #29e7ff;
+  text-shadow: 0 0 8px rgb(41 231 255 / 80%);
 }
 
 @media (pointer: coarse), (max-width: 700px) {
